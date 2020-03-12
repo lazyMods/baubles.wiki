@@ -2,4 +2,4 @@ In this wiki, you will only found how to create a Bauble Item if you want to lea
 
 * [BaubleTypes](https://github.com/lazyMods/Baubles/wiki/BaubleTypes)
 * [IBauble](https://github.com/lazyMods/Baubles/wiki/IBauble)
-* [Create Bauble Item](https://github.com/lazyMods/Baubles/wiki/CreateBaubleItem)
+* [Create Bauble Item](https://github.com/lazyMods/Baubles/wiki/Create-Bauble-Item)
