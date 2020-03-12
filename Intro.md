@@ -1,1 +1,5 @@
-In this wiki you will only found how to create a Bauble Item, if you want to learn more about the API check the repository. (Im lazy) 
+In this wiki, you will only found how to create a Bauble Item if you want to learn more about the API check the repository. (I'm lazy) 
+
+* [BaubleTypes](https://github.com/lazyMods/Baubles/wiki/BaubleTypes)
+* IBauble
+* Create Bauble Item
