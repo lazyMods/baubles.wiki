@@ -6,20 +6,6 @@ In this wiki, you will only found how to create a Bauble Item if you want to lea
 
 ### Add Baubles to your workspace
 
-* Remote Repo: (Check releases to get the tag)
-
-```
-repositories {
-   maven { 
-      url 'https://jitpack.io' 
-   }
-}
-
-dependencies {
-   compile 'com.github.lazyMods:Baubles:<CurrentReleaseTag>'
-}
-```
-
 * Local lib
 
 1. Go to releases and download baubles-...-api.jar
